@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Spiced Pork "Estofado" Fusion — Recipe</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    /* Simple, appetizing theme - single-file */
+    :root{
+      --accent:#d9480f;
+      --accent-dark:#b53b0c;
+      --card-radius:14px;
+      --max-width:1000px;
+      --bg-overlay:linear-gradient(180deg, rgba(0,0,0,0.35), rgba(0,0,0,0.55));
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      color:#222;
+      background:
+        radial-gradient(circle at 10% 10%, rgba(217,72,15,0.08), transparent 10%),
+        url('https://images.unsplash.com/photo-1543353071-087092ec393a?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      min-height:100vh;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:32px;
+    }
+
+    .shell{
+      width:100%;
+      max-width:var(--max-width);
+      background: linear-gradient(180deg, rgba(255,255,255,0.98), rgba(255,255,255,0.96));
+      border-radius:18px;
+      box-shadow: 0 18px 60px rgba(8,10,20,0.45);
+      overflow:hidden;
+    }
+
+    .hero{
+      position:relative;
+      min-height:160px;
+      background: linear-gradient(90deg, rgba(14,14,14,0.35), rgba(0,0,0,0.15)), url('https://images.unsplash.com/photo-1512058564366-c9e3b5d2f73f?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      color: #fff;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      padding:28px;
+    }
+    .hero .title{font-family: 'Playfair Display', serif; font-size:28px; margin:0; text-shadow:0 8px 30px rgba(0,0,0,0.6)}
+    .hero .subtitle{margin:6px 0 0; opacity:0.95; font-weight:300}
+
+    .content{
+      display:grid;
+      grid-template-columns: 1fr 320px;
+      gap:20px;
+      padding:24px;
+      align-items:start;
+    }
+
+    .card{
+      background: #fff;
+      border-radius:var(--card-radius);
+      padding:20px;
+      box-shadow:0 10px 30px rgba(12,14,20,0.06);
+    }
+
+    .side{
+      background: linear-gradient(180deg,#fff,#fff);
+      border-radius:12px;
+      padding:18px;
+      font-size:14px;
+      color:#333;
+      box-shadow:0 8px 28px rgba(10,12,18,0.06);
+    }
+
+    h2{font-family: 'Playfair Display', serif; color:var(--accent-dark); margin-top:0}
+    .lead{font-weight:600; margin:8px 0}
+    ul{margin:8px 0 14px 18px}
+
+    .actions{margin-top:14px}
+    .btn{
+      display:inline-block;
+      padding:10px 14px;
+      border-radius:10px;
+      text-decoration:none;
+      font-weight:600;
+      cursor:pointer;
+      user-select:none;
+    }
+    .btn-primary{
+      background: linear-gradient(90deg,var(--accent), var(--accent-dark));
+      color:white;
+      box-shadow:0 10px 30px rgba(217,72,15,0.18);
+      border: none;
+    }
+    .btn-ghost{
+      background:transparent;
+      color:var(--accent-dark);
+      border:1px solid rgba(0,0,0,0.06);
+    }
+
+    /* "Pages" inside the single file */
+    .page{display:none; opacity:0; transform:translateY(10px); transition:opacity .28s ease, transform .28s ease}
+    .page.active{display:block; opacity:1; transform:none}
+
+    /* small tweaks */
+    .instructions p, .instructions ol{color:#2b2b2b; line-height:1.5}
+    .tip{background:linear-gradient(180deg, rgba(255,246,238,0.9), #fff); padding:12px; border-radius:10px; margin-top:10px; color:#51321b}
+
+    .footer{padding:12px 20px; text-align:center; font-size:13px; color:#444}
+
+    /* Responsive */
+    @media (max-width:980px){
+      .content{grid-template-columns:1fr; padding:16px}
+      .side{order:3}
+    }
+  </style>
+</head>
+<body>
+  <div class="shell" role="application" aria-label='Spiced Pork "Estofado" Fusion recipe'>
+
+    <header class="hero" aria-hidden="false">
+      <div>
+        <h1 class="title">Spiced Pork "Estofado" Fusion</h1>
+        <p class="subtitle">Kikkoman Takumi Edition — glossy, spiced, craveable</p>
+      </div>
+    </header>
+
+    <div class="content">
+      <main class="card">
+
+        <!-- Ingredients Page -->
+        <section id="ingredients-page" class="page active">
+          <h2>Ingredients List</h2>
+
+          <p class="lead">The Meat:</p>
+          <ul>
+            <li>1/2 kg Pork cubes (lean, fat-free, and cleaned)</li>
+          </ul>
+
+          <p class="lead">The Marinade:</p>
+          <ul>
+            <li>1 tsp Cumin</li>
+            <li>1 tsp Coriander</li>
+            <li>1/2 tsp Fennel (crushed)</li>
+            <li>1/2 tsp Black pepper</li>
+            <li>1/2 tsp Turmeric</li>
+            <li>2 tbsp Soy sauce</li>
+            <li>1 tbsp Vinegar</li>
+            <li>1/4 cup Lemon-lime soda (or club soda)</li>
+          </ul>
+
+          <p class="lead">The Sauté & Braise:</p>
+          <ul>
+            <li>1 whole head of Garlic (minced)</li>
+            <li>3 tbsp Unsalted Butter (no oil)</li>
+            <li>1 cup Water</li>
+            <li>2 whole Cloves</li>
+            <li>1 small Cinnamon stick</li>
+          </ul>
+
+          <p class="lead">The Finish:</p>
+          <ul>
+            <li>3 tbsp Kikkoman Takumi Teriyaki Sauce (Original or Garlic)</li>
+            <li>1 small Eggplant (cut into strips)</li>
+            <li>1 cup Broccoli florets</li>
+            <li>1 medium Carrot (cut into strips)</li>
+          </ul>
+
+          <p class="tip"><strong>Serving Tip:</strong> Serve over plain white rice to balance the intensity of the spices.</p>
+
+          <div class="actions" aria-hidden="false">
+            <!-- Link text exactly as requested -->
+            <a id="goto-instructions" class="btn btn-primary" href="#instructions" role="button">next for the instructions</a>
+          </div>
+        </section>
+
+        <!-- Instructions Page -->
+        <section id="instructions-page" class="page instructions" aria-hidden="true">
+          <h2>Instructions</h2>
+
+          <h3>1. The 3‑Hour Marination</h3>
+          <ol>
+            <li><strong>Prep the Meat:</strong> Use a fork to prick the pork cubes—this helps flavor penetrate to the center.</li>
+            <li><strong>Combine:</strong> Mix pork with cumin, coriander, fennel, black pepper, turmeric, soy sauce, vinegar, and soda.</li>
+            <li><strong>Rest:</strong> Cover and refrigerate for <em>3 hours</em>.</li>
+            <li><strong>Separate:</strong> After 3 hours, remove the meat but keep the marinade (do not discard) for later.</li>
+          </ol>
+
+          <h3>2. The Golden Butter Sauté</h3>
+          <p>Melt the butter in a pan over medium-low heat. Add the whole head of minced garlic and stir constantly until a deep golden brown and fragrant. Pour in 1 cup water and add the cloves and cinnamon stick. Bring to a gentle boil.</p>
+
+          <h3>3. The Braise</h3>
+          <p>Add the pork to the boiling liquid and simmer until tender (about 20–25 minutes). Drain excess water and let meat sit in the dry pan for 2 minutes to evaporate remaining surface moisture.</p>
+
+          <h3>4. The Final Glaze & Veggies</h3>
+          <p>Pour the reserved marinade and <strong>3 tbsp Kikkoman Takumi Teriyaki Sauce</strong> over the pork — the Takumi will glaze the meat. Immediately add eggplant and broccoli and stir-fry for 5 minutes. Add carrot strips and cook 2–3 more minutes until slightly tender but still crisp. Toss until the sauce is thick and shiny.</p>
+
+          <div class="actions">
+            <a id="back-to-ingredients" class="btn btn-ghost" href="#ingredients" role="button">Back to ingredients</a>
+          </div>
+        </section>
+
+      </main>
+
+      <aside class="side" aria-hidden="false">
+        <h3>The Science of This Dish</h3>
+        <p><em>Why No Fat?</em> Extra-lean pork allows the spices and marinade to penetrate muscle fibers directly, while butter + Kikkoman Takumi give a clean glossy glaze.</p>
+
+        <p><em>The Soda/Vinegar Secret:</em> Acidity plus carbonation tenderizes the meat so it stays juicy even without fat.</p>
+
+        <hr style="border:none;border-top:1px solid #f0f0f0;margin:12px 0">
+
+        <h4>Chef's Notes</h4>
+        <ul>
+          <li>Don't rush the garlic browning — it builds aroma.</li>
+          <li>Adjust Takumi amount to taste for sweet-savory balance.</li>
+          <li>Serve over plain steamed rice for contrast.</li>
+        </ul>
+      </aside>
+    </div>
+
+    <div class="footer">Open this file in your browser (double-click the file). Use the buttons to switch between pages.</div>
+  </div>
+
+  <script>
+    // Simple page switcher using hash and buttons so the file behaves like two pages.
+    (function(){
+      const ing = document.getElementById('ingredients-page');
+      const inst = document.getElementById('instructions-page');
+      const goto = document.getElementById('goto-instructions');
+      const back = document.getElementById('back-to-ingredients');
+
+      function show(page){
+        if(page === 'instructions'){
+          inst.classList.add('active'); inst.setAttribute('aria-hidden','false');
+          ing.classList.remove('active'); ing.setAttribute('aria-hidden','true');
+        } else {
+          ing.classList.add('active'); ing.setAttribute('aria-hidden','false');
+          inst.classList.remove('active'); inst.setAttribute('aria-hidden','true');
+        }
+      }
+
+      // handle clicks
+      goto.addEventListener('click', function(e){
+        e.preventDefault();
+        location.hash = 'instructions';
+        show('instructions');
+        window.scrollTo({top:0,behavior:'smooth'});
+      });
+      back.addEventListener('click', function(e){
+        e.preventDefault();
+        location.hash = 'ingredients';
+        show('ingredients');
+        window.scrollTo({top:0,behavior:'smooth'});
+      });
+
+      // respond to back/forward browser buttons and initial hash
+      function handleHash(){
+        const h = location.hash.replace('#','');
+        if(h === 'instructions') show('instructions');
+        else show('ingredients');
+      }
+      window.addEventListener('hashchange', handleHash);
+      // initialize
+      handleHash();
+    })();
+  </script>
+</body>
+  </html>
